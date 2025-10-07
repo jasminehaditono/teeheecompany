@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TeeHee Company — Playful Digital Stuff</title>
+  <meta name="description" content="TeeHee Company — creative apps, playful design, and delightful experiences." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/favicon.svg" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="TeeHee Company home">
+        <img src="assets/logo.svg" alt="" class="logo" />
+        <span class="brand-text">TeeHee Company</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#team">Team</a>
+        <a href="#contact" class="cta">Contact</a>
+      </nav>
+      <button id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="mobileNav">
+        <span class="sr-only">Open menu</span>
+        ☰
+      </button>
+    </div>
+
+    <nav id="mobileNav" class="mobile-nav" hidden>
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#team">Team</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>We make small things that make people smile.</h1>
+          <p>Playful apps, tiny delightful experiences, and design that doesn't take itself too seriously.</p>
+          <div class="hero-actions">
+            <a href="#products" class="btn">See our work</a>
+            <a href="#contact" class="btn btn-outline">Get in touch</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="assets/hero-illustration.svg" alt="Playful illustration representing TeeHee Company" />
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section about">
+      <div class="container">
+        <h2>About TeeHee</h2>
+        <p class="lead">Founded on curiosity and caffeine, TeeHee Company builds approachable, joyful digital products for small teams and curious minds.</p>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>Friendly Design</h3>
+            <p>Interfaces that welcome users and guide them kindly — no jargon, no gobbledygook.</p>
+          </article>
+          <article class="card">
+            <h3>Tiny Teams</h3>
+            <p>We iterate fast and ship small features that actually make a difference.</p>
+          </article>
+          <article class="card">
+            <h3>Open Play</h3>
+            <p>Prototypes, experiments, and playful utilities released with simple docs and open hearts.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section id="products" class="section products">
+      <div class="container">
+        <h2>Products</h2>
+        <p class="lead">A few favorites — click to learn more.</p>
+
+        <ul class="products-list" role="list">
+          <li class="product">
+            <img src="assets/product-smile.png" alt="" aria-hidden="true" />
+            <div>
+              <h3>TeeHee Notifier</h3>
+              <p>Micro-notifications that cheer you on (and never nag).</p>
+              <a href="#" class="link">Learn more →</a>
+            </div>
+          </li>
+
+          <li class="product">
+            <img src="assets/product-sticker.png" alt="" aria-hidden="true" />
+            <div>
+              <h3>Sticker Studio</h3>
+              <p>Make stickers from photos and slap them in chats.</p>
+              <a href="#" class="link">Try prototype →</a>
+            </div>
+          </li>
+
+          <li class="product">
+            <img src="assets/product-play.png" alt="" aria-hidden="true" />
+            <div>
+              <h3>Playful Forms</h3>
+              <p>Forms that feel less like forms. Delightful validations included.</p>
+              <a href="#" class="link">See examples →</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Team -->
+    <section id="team" class="section team">
+      <div class="container">
+        <h2>Team</h2>
+        <p class="lead">Small but mighty.</p>
+
+        <div class="grid-3">
+          <figure class="person card">
+            <img src="assets/person-ari.jpg" alt="Ari, Founder & Designer" />
+            <figcaption>
+              <strong>Ari</strong>
+              <span>Founder & Designer</span>
+            </figcaption>
+          </figure>
+
+          <figure class="person card">
+            <img src="assets/person-sam.jpg" alt="Sam, Developer" />
+            <figcaption>
+              <strong>Sam</strong>
+              <span>Full-stack Dev</span>
+            </figcaption>
+          </figure>
+
+          <figure class="person card">
+            <img src="assets/person-lee.jpg" alt="Lee, Community" />
+            <figcaption>
+              <strong>Lee</strong>
+              <span>Community & Ops</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <p class="lead">Say hi — we'd love to hear from you.</p>
+
+        <div class="contact-grid">
+          <form id="contactForm" class="contact-form" novalidate>
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" id="name" required />
+            </label>
+
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" id="email" required />
+            </label>
+
+            <label>
+              <span>Message</span>
+              <textarea name="message" id="message" rows="6" required></textarea>
+            </label>
+
+            <div class="form-actions">
+              <button type="submit" class="btn">Send message</button>
+              <button type="button" id="clearBtn" class="btn btn-outline">Clear</button>
+            </div>
+
+            <p id="formStatus" role="status" class="form-status" aria-live="polite"></p>
+          </form>
+
+          <aside class="contact-info">
+            <h3>Office</h3>
+            <p>TeeHee Company<br/>123 Play St, Imagination City</p>
+
+            <h3>Quick links</h3>
+            <ul>
+              <li><a href="mailto:hello@teehee.example">hello@teehee.example</a></li>
+              <li><a href="#">Privacy</a></li>
+              <li><a href="#">Careers</a></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> TeeHee Company — made with a wink.</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
